@@ -5,6 +5,11 @@ WebDAV wrapper for [Naver Ndrive](http://ndrive.naver.com) built on [wsgidav](ht
 
 **DON'T FORGET TO UPDATE wsgidav.conf**
 
+## Limitation
+
+* It doesn't redirect request, but data. What it means is that the server reads data from Ndrive and sent it to the app. webdav is developed to provide files in the server.
+* Write operation is not supported yet.
+
 
 ## App that supports WebDAV streaming
 
