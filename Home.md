@@ -29,4 +29,5 @@ WebDAV wrapper for [Naver Ndrive](http://ndrive.naver.com) built on [wsgidav](ht
 ## Similar Projects
 
 * [NdriveFUSE](https://github.com/seokbeomKim/NdriveFUSE)
+* [clouddav](https://github.com/mar10/clouddav)
 * [comicdav](https://github.com/hojel/comicdav)
