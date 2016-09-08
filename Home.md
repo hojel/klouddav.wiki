@@ -31,6 +31,9 @@ WebDAV wrapper for various Cloud services built on [wsgidav](https://github.com/
 * nPlayer (_iOS_)
 * capriccio (_iOS_)
 * FileBrowser (_iOS_)
+
+### Etc
+* GoodReader (_iOS_)
 * ES File Explorer, Solid File Explorer (_Android_)
 
 ## Similar Projects
