@@ -1,9 +1,14 @@
-# ndrivedav
+# KloudDAV
 
-WebDAV wrapper for [Naver Ndrive](http://ndrive.naver.com) built on [wsgidav](https://github.com/mar10/wsgidav)
+WebDAV wrapper for various Cloud services built on [wsgidav](https://github.com/mar10/wsgidav)
 
 
 **DON'T FORGET TO UPDATE wsgidav.conf**
+
+
+## Cloud services
+* [Naver Ndrive](../ndrive)
+* [Baidu Yun](../bdyun)
 
 ## Limitation
 
@@ -16,8 +21,8 @@ WebDAV wrapper for [Naver Ndrive](http://ndrive.naver.com) built on [wsgidav](ht
 ### Comic
 
 * ComicGlass (_iOS_)
-* Challenge Comic Reader (_Android_)
 * AirComix (_iOS_/_Android_)
+* Challenge Comic Reader (_Android_)
 
 ### Music
 
@@ -28,6 +33,5 @@ WebDAV wrapper for [Naver Ndrive](http://ndrive.naver.com) built on [wsgidav](ht
 
 ## Similar Projects
 
-* [NdriveFUSE](https://github.com/seokbeomKim/NdriveFUSE)
 * [clouddav](https://github.com/mar10/clouddav)
 * [comicdav](https://github.com/hojel/comicdav)
