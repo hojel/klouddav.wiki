@@ -6,9 +6,10 @@ WebDAV wrapper for various Cloud services built on [wsgidav](https://github.com/
 **DON'T FORGET TO UPDATE wsgidav.conf**
 
 
-## Cloud services
-* [Naver Ndrive](../ndrive)
-* [Baidu Yun](../bdyun)
+## Supported Cloud services
+* [Naver Ndrive](../cloud_service#ndrive)
+* [Baidu Yun](../cloud_service#bdyun)
+
 
 ## Limitation
 
@@ -23,6 +24,7 @@ WebDAV wrapper for various Cloud services built on [wsgidav](https://github.com/
 * ComicGlass (_iOS_)
 * AirComix (_iOS_/_Android_)
 * Challenge Comic Reader (_Android_)
+* Comic Reader Mobi (_Android_)
 
 ### Music
 
