@@ -7,8 +7,8 @@ WebDAV wrapper for various Cloud services built on [wsgidav](https://github.com/
 
 
 ## Supported Cloud services
-* [Naver Ndrive](../cloud_service#ndrive)
-* [Baidu Yun](../cloud_service#bdyun)
+* [Naver Ndrive](https://github.com/hojel/klouddav/wiki/cloud_service#ndrive)
+* [Baidu Yun](https://github.com/hojel/klouddav/wiki/cloud_service#bdyun)
 
 
 ## Limitation
